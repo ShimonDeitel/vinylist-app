@@ -1,0 +1,42 @@
+{
+  "identifier": "vinylist",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_askToBuyEnabled": false
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21500000",
+      "localizations": [],
+      "name": "Vinylist - Record Log Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "vinylist_pro_monthly",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Play-count history, value tracking, backup export",
+              "displayName": "Vinylist - Record Log Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "vinylist_pro_monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Vinylist - Record Log Pro Monthly",
+          "subscriptionGroupID": "21500000",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
